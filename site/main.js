@@ -3,7 +3,7 @@
 
   // Paste your n8n Production webhook URL here. It must start with https://
   // This value is public: anyone can read it in the deployed site.
-  const WEBHOOK_URL = "";
+  const WEBHOOK_URL = "https://bashempire1792.app.n8n.cloud/webhook/bash-empire-intake";
   const TIMEOUT_MS = 15000;
 
   /* ---------- Chapter switcher ---------- */
