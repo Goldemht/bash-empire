@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self' https:; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Bash Empire | Studio for Websites and Automation</title>
-<meta name="description" content="Bash Empire is a studio that designs websites and sets up workflow automation. Request a concept and review it before committing to a build.">
+<title>Bash Empire | Websites and Automation</title>
+<meta name="description" content="Bash Empire builds websites and automates repeat office work. See a draft first, then decide whether we build it.">
 <link rel="canonical" href="__SITE_URL__/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bash Empire">
-<meta property="og:title" content="Bash Empire | Studio for Websites and Automation">
-<meta property="og:description" content="Websites and workflow automation. Review a concept before committing to a build.">
+<meta property="og:title" content="Bash Empire | Websites and Automation">
+<meta property="og:description" content="Websites and automation. See a draft first, then decide.">
 <meta property="og:url" content="__SITE_URL__/">
 <meta property="og:image" content="__SITE_URL__/assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -33,178 +33,117 @@
 
 <header class="site">
   <div class="wrap bar">
-    <a class="brand" href="#top"><img src="assets/favicon.svg" width="28" height="28" alt="">Bash Empire</a>
+    <a class="brand" href="#top">Bash Empire</a>
     <nav aria-label="Primary">
       <ul>
-        <li><a href="#systems">Systems</a></li>
-        <li><a href="#concepts">Concepts</a></li>
-        <li><a href="#process">Process</a></li>
-        <li><a href="#intake">Intake</a></li>
+        <li><a href="#concepts">Services</a></li>
+        <li><a href="#systems">How we work</a></li>
+        <li><a href="#process">Steps</a></li>
+        <li><a href="#intake">Contact</a></li>
       </ul>
     </nav>
   </div>
 </header>
 
-<p class="edge edge-left" aria-hidden="true">Bash Empire / Web and automation studio</p>
-<p class="edge edge-right" aria-hidden="true">Concept first / Build after approval</p>
-
 <main id="main">
-  <section class="hero" id="top" aria-labelledby="hero-title" data-chapter="overview">
-    <div class="backdrop" aria-hidden="true">
-      <img class="layer" data-depth="0.08" src="assets/layer-far.svg" alt="">
-      <img class="layer" data-depth="0.16" src="assets/layer-mid.svg" alt="">
-      <img class="layer" data-depth="0.28" src="assets/layer-near.svg" alt="">
-      <div class="scrim"></div>
-    </div>
-
-    <div class="wrap hero-body">
-      <p class="kicker">Studio for websites and automation</p>
-      <h1 id="hero-title">
-        <span class="sr-only">Bash Empire</span>
-        <svg class="wordmark" viewBox="0 0 734 160" aria-hidden="true" focusable="false">
-          <path d="M9 9H40L51 20V69L40 80H9M40 80L51 91V140L40 151H9M9 0V160"/>
-          <path transform="translate(74)" d="M9 160V22L22 9H38L51 22V160M9 98H51"/>
-          <path transform="translate(148)" d="M52 9H20L9 20V69L20 80H40L51 91V140L40 151H8"/>
-          <path transform="translate(222)" d="M9 0V160M51 0V160M9 80H51"/>
-          <path transform="translate(330)" d="M52 9H9V151H52M9 80H46"/>
-          <path transform="translate(404)" d="M9 160V0M67 160V0M9 14L38 78L67 14"/>
-          <path transform="translate(494)" d="M9 160V9H40L51 20V77L40 88H9"/>
-          <path transform="translate(568)" d="M9 0V160"/>
-          <path transform="translate(600)" d="M9 160V9H40L51 20V72L40 83H9M32 83L51 160"/>
-          <path transform="translate(674)" d="M52 9H9V151H52M9 80H46"/>
-        </svg>
-      </h1>
-      <div class="hero-row">
-        <p class="lede">We design websites and automate the repeat work behind them. You review a concept before any build starts.</p>
-        <a class="btn" href="#intake">Request a Concept</a>
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <h1 id="hero-title">We build websites, and take the repeat work off your desk.</h1>
+      <div class="hero-side">
+        <p>Tell us what you have now and what keeps eating your time. We draft a fix. You look at it before you agree to a build.</p>
+        <p><a class="btn" href="#intake">Request a Concept</a></p>
       </div>
-
-      <div class="switcher">
-        <div class="tabs" role="tablist" aria-label="Chapters">
-          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" data-chapter="overview"><span>01</span> Overview</button>
-          <button type="button" role="tab" id="tab-concepts" aria-controls="panel-concepts" aria-selected="false" tabindex="-1" data-chapter="concepts"><span>02</span> Concepts</button>
-          <button type="button" role="tab" id="tab-automation" aria-controls="panel-automation" aria-selected="false" tabindex="-1" data-chapter="automation"><span>03</span> Automation</button>
-          <button type="button" role="tab" id="tab-intake" aria-controls="panel-intake" aria-selected="false" tabindex="-1" data-chapter="intake"><span>04</span> Intake</button>
-        </div>
-        <div class="panel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
-          <p>Two kinds of work, separately or together: a site people can read quickly, and workflows that cut manual steps.</p>
-          <a href="#systems">View systems</a>
-        </div>
-        <div class="panel" role="tabpanel" id="panel-concepts" aria-labelledby="tab-concepts" tabindex="0" hidden>
-          <p>Start with a homepage direction you can look at, comment on, and accept or turn down.</p>
-          <a href="#concepts">View chapters</a>
-        </div>
-        <div class="panel" role="tabpanel" id="panel-automation" aria-labelledby="tab-automation" tabindex="0" hidden>
-          <p>Lead routing, follow-ups, and data entry, mapped first and then connected across the tools you use.</p>
-          <a href="#automation-pack">View the Automation Pack</a>
-        </div>
-        <div class="panel" role="tabpanel" id="panel-intake" aria-labelledby="tab-intake" tabindex="0" hidden>
-          <p>Five fields, one of them optional. Tell us what you have and what you want to change.</p>
-          <a href="#intake">Go to the form</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="systems" aria-labelledby="systems-title">
-    <div class="wrap">
-      <header class="head reveal">
-        <span class="index" aria-hidden="true">01</span>
-        <h2 id="systems-title">Systems</h2>
-        <p>What the studio does, in plain terms.</p>
-      </header>
-      <div class="bento">
-        <article class="card wide reveal">
-          <h3>Intake and scope</h3>
-          <p>We collect your goals, ask follow-up questions, and write down what is in and what is out before work starts.</p>
-        </article>
-        <article class="card reveal">
-          <h3>Design and content</h3>
-          <p>Page structure, layout, and copy arranged so visitors find what they came for.</p>
-        </article>
-        <article class="card reveal">
-          <h3>Web build</h3>
-          <p>Responsive pages kept light, and checked across screen sizes.</p>
-        </article>
-        <article class="card wide reveal">
-          <h3>Workflow automation</h3>
-          <p>We map the manual steps, connect the tools, test what happens when something fails, and document how it runs.</p>
-        </article>
-      </div>
+      <dl class="facts">
+        <div><dt>You send</dt><dd>A few lines about your business and the problem.</dd></div>
+        <div><dt>You get</dt><dd>A homepage draft, a workflow outline, or both.</dd></div>
+        <div><dt>You decide</dt><dd>Build it, change it, or stop there.</dd></div>
+      </dl>
     </div>
   </section>
 
   <section id="concepts" aria-labelledby="concepts-title">
     <div class="wrap">
-      <header class="head reveal">
-        <span class="index" aria-hidden="true">02</span>
-        <h2 id="concepts-title">Concepts</h2>
-        <p>Three ways to start. Scope and price are agreed in writing before paid work begins.</p>
-      </header>
-      <div class="chapters">
-        <article class="card chapter reveal">
-          <p class="tag">Chapter A</p>
-          <h3>Homepage Concept Sprint</h3>
-          <p class="fit">A direction to react to before committing to a full site.</p>
-          <ul>
-            <li>Homepage layout and visual direction</li>
-            <li>Draft headline and section copy</li>
-            <li>Notes on what a full build would include</li>
-          </ul>
-          <a class="more" href="#intake" data-service="Website">Request a concept</a>
-        </article>
-        <article class="card chapter reveal">
-          <p class="tag">Chapter B</p>
-          <h3>Website Build</h3>
-          <p class="fit">A new site, or a rebuild of the one you have.</p>
-          <ul>
-            <li>Responsive pages built from the approved concept</li>
-            <li>Contact or intake form setup</li>
-            <li>Basic on-page SEO and social preview tags</li>
-            <li>Launch help and handoff notes</li>
-          </ul>
-          <a class="more" href="#intake" data-service="Website">Ask about a build</a>
-        </article>
-        <article class="card chapter reveal" id="automation-pack">
-          <p class="tag">Chapter C</p>
-          <h3>Automation Pack</h3>
-          <p class="fit">Repeat tasks that follow the same steps each time.</p>
-          <ul>
-            <li>Map of the current manual workflow</li>
-            <li>Automations connecting the tools you use</li>
-            <li>Error alerts and test runs before go-live</li>
-            <li>Plain-language documentation</li>
-          </ul>
-          <a class="more" href="#intake" data-service="Automation">Ask about automation</a>
-        </article>
+      <div class="head">
+        <h2 id="concepts-title">What you can ask us for</h2>
+        <p>Price and scope are written down and agreed before any paid work starts.</p>
+      </div>
+
+      <article class="job">
+        <h3>Homepage draft</h3>
+        <p>For when you want to see a direction before paying for a whole site.</p>
+        <ul>
+          <li>Layout and look of the homepage</li>
+          <li>A first pass at the headline and section text</li>
+          <li>Notes on what a full build would include</li>
+        </ul>
+        <a href="#intake" data-service="Website">Ask for a draft</a>
+      </article>
+
+      <article class="job">
+        <h3>Website build</h3>
+        <p>A new site, or a rebuild of the one that no longer does its job.</p>
+        <ul>
+          <li>Pages that work on phones and desktops</li>
+          <li>A contact or intake form</li>
+          <li>Page titles, descriptions and link previews</li>
+          <li>Help going live, plus handoff notes</li>
+        </ul>
+        <a href="#intake" data-service="Website">Ask about a site</a>
+      </article>
+
+      <article class="job" id="automation-pack">
+        <h3>Automation</h3>
+        <p>For jobs you do the same way every time, like passing on leads, sending follow-ups or retyping data.</p>
+        <ul>
+          <li>A map of how the work happens today</li>
+          <li>Your tools connected so the steps run themselves</li>
+          <li>Alerts when something fails, tested before launch</li>
+          <li>Written notes in plain English</li>
+        </ul>
+        <a href="#intake" data-service="Automation">Ask about automation</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="systems" aria-labelledby="systems-title">
+    <div class="wrap split">
+      <h2 id="systems-title">How we work</h2>
+      <div class="rules">
+        <h3>We write the scope down.</h3>
+        <p>We ask questions first, then list what is included and what is not.</p>
+        <h3>You see it early.</h3>
+        <p>A draft comes before a build, while changing your mind is still cheap.</p>
+        <h3>We keep it light.</h3>
+        <p>The simplest setup that does the job, checked on different screen sizes.</p>
+        <h3>You are not locked in.</h3>
+        <p>At handoff you get the files, the access and notes on how it runs.</p>
       </div>
     </div>
   </section>
 
   <section id="process" aria-labelledby="process-title">
     <div class="wrap">
-      <header class="head reveal">
-        <span class="index" aria-hidden="true">03</span>
-        <h2 id="process-title">Process</h2>
-        <p>Three steps, with a decision point before the build.</p>
-      </header>
+      <div class="head">
+        <h2 id="process-title">From first message to handoff</h2>
+      </div>
       <ol class="steps">
-        <li class="card reveal"><h3>Intake</h3><p>You send your goals, current site if you have one, and the tasks that take up your time.</p></li>
-        <li class="card reveal"><h3>Concept / Automation Draft</h3><p>We prepare a homepage concept, a workflow map, or both. You review it and say what to change.</p></li>
-        <li class="card reveal"><h3>Build &amp; Handoff</h3><p>Once you approve the draft and scope, we build, test, and hand over the files, access, and notes.</p></li>
+        <li><h3>You tell us the problem</h3><p>Your goals, your current site if you have one, and the tasks that take up your time.</p></li>
+        <li><h3>We draft, you mark it up</h3><p>A homepage concept, a workflow outline, or both. Say what is wrong with it.</p></li>
+        <li><h3>We build and hand over</h3><p>Only after you approve the draft and the price. We test it, then it is yours to run.</p></li>
       </ol>
-      <div class="faq reveal">
+
+      <div class="faq">
         <details>
           <summary>How long does it take?</summary>
-          <p>It depends on scope and on how quickly content and feedback come back. We give an estimated timeline after intake, before you agree to anything.</p>
+          <p>It depends on the size of the job and how quickly content and feedback come back. We give you an estimate after your first message, before you agree to anything.</p>
         </details>
         <details>
-          <summary>How do revisions work?</summary>
-          <p>You review the draft and send changes before the build. The number of revision rounds is written into the scope. Requests beyond it are quoted separately.</p>
+          <summary>How many rounds of changes do I get?</summary>
+          <p>The number is written into the scope. Requests beyond it are quoted separately.</p>
         </details>
         <details>
-          <summary>Is the preview no-obligation?</summary>
-          <p>Yes. Requesting and reviewing a concept does not commit you to a build.</p>
+          <summary>Do I have to go ahead after seeing the draft?</summary>
+          <p>No. Asking for a draft and looking at it does not commit you to a build.</p>
         </details>
       </div>
     </div>
@@ -212,42 +151,41 @@
 
   <section id="intake" aria-labelledby="intake-title">
     <div class="wrap intake">
-      <header class="head reveal">
-        <span class="index" aria-hidden="true">04</span>
-        <h2 id="intake-title">Intake</h2>
-        <p>Request a concept. All fields are required unless marked optional.</p>
-      </header>
+      <div>
+        <h2 id="intake-title">Tell us what needs fixing</h2>
+        <p>Five short questions. Only the website address is optional. We reply to the email you give.</p>
+      </div>
 
       <div>
-        <noscript><p class="status error-state">This form needs JavaScript. Please enable it and reload the page.</p></noscript>
-        <form id="intake-form" class="card" method="post" novalidate>
+        <noscript><p class="status error-state">This form needs JavaScript. Please turn it on and reload the page.</p></noscript>
+        <form id="intake-form" method="post" novalidate>
           <div class="field">
-            <label for="business_name">Business name</label>
+            <label for="business_name">What is your business called?</label>
             <input id="business_name" name="business_name" type="text" autocomplete="organization" maxlength="120" required aria-describedby="business_name-error">
             <p class="error" id="business_name-error"></p>
           </div>
           <div class="field">
-            <label for="contact_email">Contact email</label>
-            <input id="contact_email" name="contact_email" type="email" autocomplete="email" maxlength="254" required aria-describedby="contact_email-error">
+            <label for="contact_email">Where should we reply?</label>
+            <input id="contact_email" name="contact_email" type="email" autocomplete="email" maxlength="254" placeholder="you@yourbusiness.com" required aria-describedby="contact_email-error">
             <p class="error" id="contact_email-error"></p>
           </div>
           <div class="field">
-            <label for="website_url">Website URL <span class="hint">(optional)</span></label>
-            <input id="website_url" name="website_url" type="text" inputmode="url" autocomplete="url" maxlength="300" placeholder="example.com" aria-describedby="website_url-error">
+            <label for="website_url">Your current website <span class="hint">(optional)</span></label>
+            <input id="website_url" name="website_url" type="text" inputmode="url" autocomplete="url" maxlength="300" placeholder="yourbusiness.com" aria-describedby="website_url-error">
             <p class="error" id="website_url-error"></p>
           </div>
           <div class="field">
-            <label for="service_type">Service type</label>
+            <label for="service_type">What do you need?</label>
             <select id="service_type" name="service_type" required aria-describedby="service_type-error">
               <option value="">Choose one</option>
-              <option value="Website">Website</option>
+              <option value="Website">A website</option>
               <option value="Automation">Automation</option>
               <option value="Both">Both</option>
             </select>
             <p class="error" id="service_type-error"></p>
           </div>
           <div class="field">
-            <label for="project_notes">Project notes</label>
+            <label for="project_notes">What is going on, and what would you like to change?</label>
             <textarea id="project_notes" name="project_notes" maxlength="3000" required aria-describedby="project_notes-error"></textarea>
             <p class="error" id="project_notes-error"></p>
           </div>
@@ -258,7 +196,7 @@
           </div>
           <button class="btn" type="submit" disabled>Request a Concept</button>
           <p class="status" id="form-status" role="status" aria-live="polite"></p>
-          <p class="fine">Please do not include passwords or payment information.</p>
+          <p class="fine">Please leave out passwords and payment details.</p>
         </form>
       </div>
     </div>
@@ -266,12 +204,14 @@
 </main>
 
 <footer>
-  <div class="wrap">
+  <div class="wrap foot">
     <p class="foot-name">Bash Empire</p>
-    <p>Web and automation studio. Working region and timezone are confirmed in our first reply.</p>
-    <p><strong>Privacy:</strong> details you send through the form are used to respond to your request. This page sets no cookies and loads no analytics.</p>
-    <p><strong>Terms:</strong> requesting a concept is not a contract. Paid work starts only after scope and price are agreed in writing.</p>
-    <p>&copy; <span id="year">2026</span> Bash Empire</p>
+    <div>
+      <p>Websites and automation. We confirm our region and timezone in our first reply.</p>
+      <p><strong>Privacy:</strong> what you send through the form is used to respond to your request. This page sets no cookies and loads no analytics.</p>
+      <p><strong>Terms:</strong> asking for a draft is not a contract. Paid work starts only after scope and price are agreed in writing.</p>
+      <p>&copy; <span id="year">2026</span> Bash Empire</p>
+    </div>
   </div>
 </footer>
 </body>
